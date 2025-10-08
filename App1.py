@@ -2,6 +2,8 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import streamlit as st
+
 
 def load_data():
     from datetime import datetime, timedelta
@@ -56,6 +58,7 @@ if __name__ == '__main__':
     plt.xlabel('File Size (MB)')
     plt.ylabel('Frequency')
     plt.tight_layout()
-    plt.show()
+    st.pyplot()
+
      
     
